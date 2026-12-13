@@ -42,7 +42,7 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [🐸 A Confident Frog&#39;s Bold Challenge 🤣🤣 #politics #politicalnews #trending](https://www.youtube.com/shorts/_7nl7FpjMo0)
+- [🐸 A Confident Frog&#39;s Bold Challenge 🤣🤣 #funny #aivideo #animation](https://www.youtube.com/shorts/_7nl7FpjMo0)
 - [Mandrill vs Jaguar #animation #trending #jaguar #monkey](https://www.youtube.com/shorts/WcpObyuRLmE)
 - [Small things always matter. #quotes #family #wifehusbandcomedy](https://www.youtube.com/shorts/jBIL0ngWQLw)
 - [Devutthana Ekadashi   #mahadev #vishnu #cosmic #galaxy](https://www.youtube.com/shorts/HJ5_hGfikaI)
