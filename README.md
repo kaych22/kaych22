@@ -45,7 +45,7 @@
 - [My sweetheart Emma 🥰♥️ with the trend #love #smile #family #bike #photography #mahadev 🙏](https://www.youtube.com/shorts/oxW0QJEABU8)
 - [☕ Perfecting The Art Of The Coffee Pour #morning #coffee](https://www.youtube.com/shorts/p-653A0GuUg)
 - [🐸 A Confident Frog&#39;s Bold Challenge 🤣🤣 #funny #aivideo #animation](https://www.youtube.com/shorts/_7nl7FpjMo0)
-- [Mandrill vs Jaguar #animation #trending #jaguar #monkey](https://www.youtube.com/shorts/WcpObyuRLmE)
+- [Mandrill vs Jaguar #animation #trending #jaguar #animals](https://www.youtube.com/shorts/WcpObyuRLmE)
 - [Small things always matter. #quotes #family #wifehusbandcomedy](https://www.youtube.com/shorts/jBIL0ngWQLw)
 <!-- YOUTUBE:END -->
 
