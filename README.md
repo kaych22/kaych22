@@ -42,11 +42,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [❄️ A Peaceful Winter Night Together #love #lovesong #winter](https://www.youtube.com/shorts/zmIxIOpWC_E)
+- [❄️ Goku vs Frieza: A Clash of Eternal Energy #dragonball #animation #goku](https://www.youtube.com/shorts/qak6uY0hkww)
+- [❄️ A Peaceful Winter Night Together #love #lovesong #christmas](https://www.youtube.com/shorts/zmIxIOpWC_E)
 - [🛵 Watch This Bridal Lehenga Transform Into A Scooter #funny](https://www.youtube.com/shorts/6oo0vp-Ft78)
 - [My sweetheart Emma 🥰♥️ with the trend #love #smile #family #bike #photography #mahadev 🙏](https://www.youtube.com/shorts/oxW0QJEABU8)
 - [☕ Perfecting The Art Of The Coffee Pour #morning #coffee](https://www.youtube.com/shorts/p-653A0GuUg)
-- [🐸 A Confident Frog&#39;s Bold Challenge 🤣🤣 #funny #aivideo #animation](https://www.youtube.com/shorts/_7nl7FpjMo0)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCDR585XSUwK6DUQR7CHy9VA)
