@@ -42,11 +42,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [🍂 A Lifetime of Love in Under a Minute #love #marriage #hearttouching](https://www.youtube.com/shorts/g2zC56rNHiI)
 - [we actually found it. #waterfall #nature #happy](https://www.youtube.com/shorts/zbArRrH8TQ0)
 - [❄️ Goku vs Frieza: A Clash of Eternal Energy #dragonball #animation #goku](https://www.youtube.com/shorts/qak6uY0hkww)
 - [❄️ A Peaceful Winter Night Together #love #lovesong #christmas](https://www.youtube.com/shorts/zmIxIOpWC_E)
 - [🛵 Watch This Bridal Lehenga Transform Into A Scooter #funny](https://www.youtube.com/shorts/6oo0vp-Ft78)
-- [My sweetheart Emma 🥰♥️ with the trend #love #smile #family #bike #photography #mahadev 🙏](https://www.youtube.com/shorts/oxW0QJEABU8)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCDR585XSUwK6DUQR7CHy9VA)
