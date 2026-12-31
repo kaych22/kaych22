@@ -42,11 +42,11 @@
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [🌸 A Heartfelt Message of Gratitude to Everyone. #newyear #art #trending #reels #animation](https://www.youtube.com/shorts/CvGD-zM5Nx8)
 - [Trapped 👻🙀 #horror #trending #horrorstories #story #ghost](https://www.youtube.com/shorts/dAxN5ybX9wQ)
 - [Merry Christmas &amp; Happy Holidays 🎄🎇🥳🎉 #christmas #xmas #europe #usa #santa](https://www.youtube.com/shorts/cFqalNK4JP0)
 - [🚴 A Brave Pelican’s Coastal Rescue Mission #funny #animation #trending #cartoon](https://www.youtube.com/shorts/WuYtHF4tJ4c)
 - [🍂 A Lifetime of Love in Under a Minute #love #marriage #hearttouching](https://www.youtube.com/shorts/g2zC56rNHiI)
-- [we actually found it. #waterfall #nature #happy](https://www.youtube.com/shorts/zbArRrH8TQ0)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCDR585XSUwK6DUQR7CHy9VA)
